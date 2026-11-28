@@ -181,3 +181,14 @@ char *star = "Star";
 // that's why you cannot edit star
 star[0] = 's'; // segfault
 ```
+
+## Modern C (C23) - `ISO/IEC 9899:2024`
+
+- `bool` as first-class primivite
+- `nullptr`
+- `auto` with type inference
+- `constexpr`
+- `typeof` preserve types qualifier
+- `#elifdef` and `elifndef`
+- `static_assert` checks as compile-time
+- and more
