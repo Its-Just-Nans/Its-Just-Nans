@@ -127,8 +127,16 @@ python -m zipfile -e archive.zip output_dir
 
 ```sh
 python -m venv my_venv
-
 source my_venv/bin/activate
+
+# using uv
+uv venv --python 3.14 .venv
+source .venv/bin/activate
+uv pip install requests
+
+
+# to exit
+deactivate
 ```
 
 ## Pip config
