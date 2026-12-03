@@ -34,6 +34,10 @@ cargo build --timings
 # list installed packages
 cargo install --list
 cargo install --root .cargo/ --list
+
+# View expanded code
+cargo rustc --profile=check -- -Zunpretty=expanded
+cargo rustc --bin NAME --profile=check -- -Zunpretty=expanded
 ```
 
 ## Default `lib.rs`
