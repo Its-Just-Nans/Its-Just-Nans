@@ -15008,7 +15008,7 @@
             "number": 238,
             "title": "fix: add app loader",
             "url": "https://github.com/emilk/eframe_template/pull/238",
-            "state": "OPEN",
+            "state": "MERGED",
             "createdAt": "2026-09-28T17:25:21Z",
             "baseRepository": {
                 "url": "https://github.com/emilk/eframe_template",
