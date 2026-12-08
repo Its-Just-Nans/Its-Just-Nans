@@ -16001,7 +16001,7 @@
             "baseRepository": {
                 "url": "https://github.com/rerun-io/rerun",
                 "name": "rerun",
-                "description": "Visualize, query, and stream to train on multimodal robotics data.",
+                "description": "The interface to robotics data.   Rerun SDK is an open-source toolkit for robotics data, from collection to training and deployment. It includes the Rerun Viewer and Rerun DB local to inspect and query your data.",
                 "owner": {
                     "login": "rerun-io"
                 },
@@ -16022,12 +16022,12 @@
             "number": 13004,
             "title": "fix: add a cursor pointer to the addView menu",
             "url": "https://github.com/rerun-io/rerun/pull/13004",
-            "state": "OPEN",
+            "state": "CLOSED",
             "createdAt": "2026-11-09T13:08:54Z",
             "baseRepository": {
                 "url": "https://github.com/rerun-io/rerun",
                 "name": "rerun",
-                "description": "Visualize, query, and stream to train on multimodal robotics data.",
+                "description": "The interface to robotics data.   Rerun SDK is an open-source toolkit for robotics data, from collection to training and deployment. It includes the Rerun Viewer and Rerun DB local to inspect and query your data.",
                 "owner": {
                     "login": "rerun-io"
                 },
