@@ -240,6 +240,8 @@
 - <https://ciechanow.ski/archives/> - blog with great interactive examples
 - <https://www.brendangregg.com/blog/> - blog
 - <https://thume.ca/archive.html> - blog
+- <https://egar.fr/> - french comics
+- <https://xkcd.com/> - comics
 
 ## IRL tools
 
