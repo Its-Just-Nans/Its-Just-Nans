@@ -213,6 +213,12 @@ exiftool -d '%Y-%m-%d_%H-%M%-S%%-c.%%e' '-filename<CreateDate' .
 
 > Reference <https://blog.wxm.be/2024/07/26/exiftool-rename-from-date.html>
 
+## exiftool change GPS
+
+```sh
+exiftool -GPSLatitude=48.85 -GPSLatitudeRef=N -GPSLongitude=2.35 -GPSLongitudeRef=E image.jpg
+```
+
 ## exiftool check
 
 ```sh
