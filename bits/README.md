@@ -276,9 +276,6 @@
 - <https://makemydrivefun.com/> - make my drive fun
 - <https://yums.email/> - recipe scraping
 - <https://remonterletemps.ign.fr/>
-- <https://www.pappers.fr/>
-- <https://www.societe.ninja/>
-- <https://www.jurisprudence.ninja/>
 - <https://recomedicales.fr/> - medecine
 - <https://ib.bioninja.com.au/>
 - <https://www.onezoom.org/life/> - map of animals
