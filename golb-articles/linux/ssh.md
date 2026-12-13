@@ -9,6 +9,9 @@ keywords: ssh, security, linux
 
 ```sh
 ssh-keygen -t ed25519 -C "$USER@$(hostname)"
+
+# using post quantum key
+ssh-keygen -t mldsa44-ed25519 -C "$USER@$(hostname)"
 ```
 
 ## Change SSH server config
