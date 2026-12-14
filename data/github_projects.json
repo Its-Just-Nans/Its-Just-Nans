@@ -1054,7 +1054,9 @@
         "archivedAt": null,
         "homepageUrl": "https://yakb.n4n5.dev/",
         "forkCount": 1,
-        "licenseInfo": null,
+        "licenseInfo": {
+            "name": "Other"
+        },
         "primaryLanguage": {
             "name": "MDX",
             "color": "#fcb32c"

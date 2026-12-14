@@ -14930,7 +14930,7 @@
             "number": 3311,
             "title": "feat: add button quick TOTP",
             "url": "https://github.com/PhilippC/keepass2android/pull/3311",
-            "state": "OPEN",
+            "state": "CLOSED",
             "createdAt": "2026-09-24T18:35:24Z",
             "baseRepository": {
                 "url": "https://github.com/PhilippC/keepass2android",
@@ -15294,7 +15294,7 @@
             "number": 88,
             "title": "feat: add example on document_info",
             "url": "https://github.com/typst/pdf-writer/pull/88",
-            "state": "OPEN",
+            "state": "MERGED",
             "createdAt": "2026-10-14T20:19:28Z",
             "baseRepository": {
                 "url": "https://github.com/typst/pdf-writer",
