@@ -19,7 +19,7 @@
 
 - <https://tempo.xyz/>
 - <https://neal.fun/deep-sea/>
-- <https://bruno-simon.com/>
+- <https://bruno-simon.com/> - portfolio
 - <https://madebyevan.com/dft/> - Discrete Fourier Transform Demo
 - <https://jayse.tv/v2/?portfolio=enders-game>
 - <https://www.searchsystem.co/>
@@ -62,8 +62,6 @@
 
 ## Videos
 
-- <https://www.youtube.com/watch?v=-5tak0tHqIg> - externOS
-- <https://www.youtube.com/watch?v=hvVXj1mMHWs> - Xpider - World's Cutest Spider Robot!
 - <https://www.youtube.com/watch?v=BieAw6lwntU> - Matrix protocol - just use Matrix.
 - <https://www.youtube.com/watch?v=OAH0MoAv2CI> - Cuts & Transitions 101
 - <https://www.youtube.com/@Reducible> - how some things work
@@ -171,7 +169,6 @@
 - <https://missing.csail.mit.edu/> - missing CS semester
 - <https://www.c-language.org/> - C language
 - <https://github.com/FFmpeg/asm-lessons> - asm lessons
-- <http://libpng.org/> - libpng reference
 - <https://wiki.mozilla.org/Areweyet>
 - <https://www.recyclermonbateau.fr/> - boat recycling
 - <https://c-git.github.io/>
@@ -341,7 +338,7 @@
 - <https://jsonhero.io/> - json vision
 - <https://github.com/mtytel/helm> - music synthesizer
 - <https://expo.dev/> - mobile application development
-- <https://mathew-kurian.github.io/CharacterMap/> - to see font
+- <https://mathew-kurian.github.io/CharacterMap/> - to see font https://n4n5.dev/CharacterMap/
 - <https://www.nayuki.io/page/png-file-chunk-inspector> - online `pngcheck` like tool
 - <https://gtfobins.github.io/> - bypass unix security
 - <https://github.com/luigifcruz/CyberEther> - SDR
