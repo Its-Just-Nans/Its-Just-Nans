@@ -250,6 +250,7 @@
 - <https://adresse.data.gouv.fr/> - address in France
 - <https://sdrmap.org> - amateur boat and plane map
 - <https://www.navily.com/> - boat anchorage
+- <https://diffusion.shom.fr/application-mobile-nav-co.html> - nav app
 - <https://www.loisirs-nautic.fr/> - french boat license training
 - <https://appchart.c-map.com/> - map for boat
 - <https://www.arcgis.com/apps/dashboards/fe88b5e18c6443c7afaf6e32f8432687> - Sunken Ships of the Second World War

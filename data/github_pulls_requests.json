@@ -16353,5 +16353,31 @@
                 }
             }
         }
+    },
+    {
+        "node": {
+            "id": "PR_kwDOBEyLlM8AAAABX3GT-A",
+            "number": 1310,
+            "title": "feat: remove alloc in SimplifyingPathParser",
+            "url": "https://github.com/linebender/resvg/pull/1310",
+            "state": "OPEN",
+            "createdAt": "2026-12-17T21:54:01Z",
+            "baseRepository": {
+                "url": "https://github.com/linebender/resvg",
+                "name": "resvg",
+                "description": "An SVG rendering library.",
+                "owner": {
+                    "login": "linebender"
+                },
+                "languages": {
+                    "nodes": [
+                        {
+                            "name": "Rust",
+                            "color": "#dea584"
+                        }
+                    ]
+                }
+            }
+        }
     }
 ]
