@@ -564,3 +564,31 @@ editcap -r input.pcapng output_first70000.pcapng 0-69999
 ```sh
 colormgr get-devices
 ```
+
+## cryptsetup
+
+```sh
+# be root
+df -h
+
+apt install cryptsetup
+
+# create a LUKS encrypted volume
+cryptsetup -v --type luks2 --label $luks_label luksFormat $disk_path
+
+# open the encrypted volume
+cryptsetup luksOpen $disk_path $cryptsetup_name
+ls -la /dev/mapper/$cryptsetup_name
+cryptsetup -v status $cryptsetup_name
+
+# create a filesystem
+dd if=/dev/zero of=/dev/mapper/$cryptsetup_name bs=1M status=progress
+mkfs.ext4 -L $ext4_label /dev/mapper/$cryptsetup_name
+
+# test mounting
+mount /dev/mapper/$cryptsetup_name $mount_point
+
+# unmount and close
+umount $mount_point
+cryptsetup luksClose $cryptsetup_name
+```
