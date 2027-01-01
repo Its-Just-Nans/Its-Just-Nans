@@ -41,10 +41,10 @@ E  # move to end of word before a whitespace
 $  # move to end of line
 _  # move to first non-blank character of the line
 g_ # move to last non-blank character of the line
-f<char> # to next <char> cursor is on <char> (same line)
-F<char> # to previous <char> cursor is on <char> (same line)
-t<char> # to next <char> cursor is before (same line)
-F<char> # to previous <char> cursor is after (same line)
+f<char> # to next <char>;     cursor lands on <char> (same line)
+F<char> # to previous <char>; cursor lands on <char> (same line)
+t<char> # to next <char>;     cursor lands before (same line)
+T<char> # to previous <char>; cursor lands after (same line)
 
 # you can combine
 df" # delete to " and "
